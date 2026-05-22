@@ -1,0 +1,94 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:linear-gradient(135deg,#141e30,#243b55);
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    text-align:center;
+}
+
+h1{
+    margin-bottom:20px;
+    font-size:40px;
+}
+
+.scoreboard{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin-bottom:20px;
+    font-size:20px;
+}
+
+#status{
+    margin-bottom:20px;
+}
+
+.board{
+    display:grid;
+    grid-template-columns:repeat(3,100px);
+    gap:10px;
+    justify-content:center;
+}
+
+.cell{
+    width:100px;
+    height:100px;
+    background:white;
+    color:black;
+    font-size:50px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    cursor:pointer;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.cell:hover{
+    transform:scale(1.05);
+}
+
+.winner{
+    background:#28a745 !important;
+    color:white;
+}
+
+.buttons{
+    margin-top:20px;
+}
+
+button{
+    padding:12px 20px;
+    margin:10px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+#restart-btn{
+    background:#dc3545;
+    color:white;
+}
+
+#computer-btn{
+    background:#007bff;
+    color:white;
+}
